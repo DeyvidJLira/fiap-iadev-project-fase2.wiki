@@ -1,6 +1,8 @@
 # Introdução
 Projeto destinado ao **Desafio da Fase 2*** do curso de pós graduação "AI para devs" na FIAP.
 
+[Documentação do código fonte](https://github.com/DeyvidJLira/fiap-iadev-project-fase2/wiki/Documenta%C3%A7%C3%A3o)
+
 ## Desafio 
 O desafio consiste em projetar, implementar e testar um sistema que  utilize Algoritmos Genéticos para otimizar uma função ou resolver um problema complexo de otimização. Você pode escolher problemas como otimização de rotas, alocação de recursos e design de redes neurais. 
 
