@@ -11,14 +11,14 @@ Uma empresa de turismo deseja fornecer para os clientes um roteiro que esteja de
 
 Existe alguns requisitos que precisam serem atendidos:
 - O roteiro não pode ter um destino repetido;
-- Quanto menor a distância total pecorrida do roteiro, melhor;
+- Quanto menor a distância total percorrida do roteiro, melhor;
 - O custo total do roteiro a ser proposto tem que estar abaixo do orçamento do cliente;
 - Quando maior o total de pontuação dos eventos juntos, melhor.
 
 ## Screenshots
-![Processsando](https://github.com/DeyvidJLira/fiap-iadev-project-fase2/blob/main/images/screenshot_1.jpg)
-![Processamento finalizado](https://github.com/DeyvidJLira/fiap-iadev-project-fase2/blob/main/images/screenshot_2.jpg)
-![Testando outro modelo](https://github.com/DeyvidJLira/fiap-iadev-project-fase2/blob/main/images/screenshot_3.jpg)
+![Processsando](https://github.com/DeyvidJLira/fiap-iadev-project-fase2/blob/main/static/images/screenshot_1.jpg)
+![Processamento finalizado](https://github.com/DeyvidJLira/fiap-iadev-project-fase2/blob/main/static/images/screenshot_2.jpg)
+![Testando outro modelo](https://github.com/DeyvidJLira/fiap-iadev-project-fase2/blob/main/static/images/screenshot_3.jpg)
 
 ## Como estar organizado
 O projeto é formado pelas seguintes pastas e arquivos, com os respectivos propósitos:
@@ -28,7 +28,7 @@ O projeto é formado pelas seguintes pastas e arquivos, com os respectivos prop�
 - draw_functions.py - reúne as funções de desenhar algum tipo de conteúdo na tela;
 - main.py - ponto de partida para execução do projeto;
 - setup.py - contém várias constantes utilizadas no projeto;
-- util.py - contém algumas funções utilitárias, como por exemplo converter geolocalização para pixel.
+- util.py - contém algumas funções utilitárias, como calcular a distância.
 
 ## Testes e Resultados
 Em breve...
